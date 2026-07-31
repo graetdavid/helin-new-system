@@ -1,0 +1,188 @@
+{
+  "book": "必刷题必修一",
+  "book_id": "bixiti-physics-compulsory-1",
+  "generated_from": "bixiti-compulsory1-effective.json",
+  "question_count": 549,
+  "knowledge_nodes": 1021,
+  "by_kind": {
+    "book": 1,
+    "chapter": 5,
+    "知识点": 571,
+    "专题": 142,
+    "概念": 125,
+    "模型": 46,
+    "规律": 100,
+    "方法": 29,
+    "易错点": 2
+  },
+  "hierarchy_edges": 1020,
+  "related_edges": 80,
+  "question_links": 7746,
+  "links_by_role": {
+    "primary": 1584,
+    "concept": 504,
+    "topic": 274,
+    "chapter": 549,
+    "legacy_mapped": 1671,
+    "legacy_raw": 2393,
+    "model": 185,
+    "law": 441,
+    "misconception": 4,
+    "method": 141
+  },
+  "legacy_targets": 434,
+  "legacy_mapped": 431,
+  "filter": {
+    "min_layer_count": 2,
+    "min_misc_count": 2
+  },
+  "chapters": {
+    "第一章 描述运动的基本概念": {
+      "questions": 88,
+      "nodes": 140,
+      "primary_kp": 73
+    },
+    "第二章 匀变速直线运动的规律": {
+      "questions": 107,
+      "nodes": 243,
+      "primary_kp": 143
+    },
+    "第三章 相互作用": {
+      "questions": 174,
+      "nodes": 294,
+      "primary_kp": 151
+    },
+    "第四章 牛顿运动定律": {
+      "questions": 164,
+      "nodes": 307,
+      "primary_kp": 172
+    },
+    "题型专练": {
+      "questions": 16,
+      "nodes": 36,
+      "primary_kp": 32
+    }
+  },
+  "top_primary_knowledge": [
+    {
+      "title": "牛顿第二定律",
+      "count": 115
+    },
+    {
+      "title": "共点力平衡",
+      "count": 104
+    },
+    {
+      "title": "滑动摩擦力",
+      "count": 61
+    },
+    {
+      "title": "匀变速直线运动",
+      "count": 55
+    },
+    {
+      "title": "v-t图像",
+      "count": 53
+    },
+    {
+      "title": "平均速度",
+      "count": 44
+    },
+    {
+      "title": "胡克定律",
+      "count": 37
+    },
+    {
+      "title": "静摩擦力",
+      "count": 32
+    },
+    {
+      "title": "加速度",
+      "count": 29
+    },
+    {
+      "title": "x-t图像",
+      "count": 23
+    },
+    {
+      "title": "受力分析",
+      "count": 23
+    },
+    {
+      "title": "位移",
+      "count": 21
+    },
+    {
+      "title": "牛顿第三定律",
+      "count": 20
+    },
+    {
+      "title": "相对运动",
+      "count": 19
+    },
+    {
+      "title": "力的合成",
+      "count": 19
+    },
+    {
+      "title": "力的分解",
+      "count": 15
+    },
+    {
+      "title": "动态平衡",
+      "count": 15
+    },
+    {
+      "title": "超重与失重",
+      "count": 15
+    },
+    {
+      "title": "动摩擦因数",
+      "count": 14
+    },
+    {
+      "title": "质点",
+      "count": 12
+    },
+    {
+      "title": "弹力",
+      "count": 12
+    },
+    {
+      "title": "路程",
+      "count": 11
+    },
+    {
+      "title": "瞬时速度",
+      "count": 11
+    },
+    {
+      "title": "速度变化量",
+      "count": 11
+    },
+    {
+      "title": "自由落体",
+      "count": 11
+    },
+    {
+      "title": "位移与路程",
+      "count": 10
+    },
+    {
+      "title": "力的合成与分解",
+      "count": 10
+    },
+    {
+      "title": "正交分解",
+      "count": 10
+    },
+    {
+      "title": "整体法与隔离法",
+      "count": 9
+    },
+    {
+      "title": "惯性",
+      "count": 9
+    }
+  ]
+}
